@@ -1,5 +1,7 @@
 # Intelligent Visual Classification Pipeline
 
+![Intelligent Visual Classification project banner](assets/readme-hero.png)
+
 Clean, reproducible computer vision portfolio project for multiclass chest X-ray image classification.
 
 This repository is a professional portfolio implementation of an image-classification workflow. It does not include private briefs, answer sheets, grading feedback, raw reports, zipped submissions, restricted datasets or trained checkpoint files.
